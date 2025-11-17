@@ -1,0 +1,25 @@
+[2025-06-27T13:32:36.187Z] INFO: 📩 Processing email to hritikp874@gmail.com
+[2025-06-27T13:36:43.632Z] INFO: 📩 Processing email to hritikp874@gmail.com
+[2025-06-30T06:08:22.838Z] INFO: 📩 Processing email to hritikp874@gmail.com
+[2025-06-30T06:15:13.168Z] INFO: 📩 Processing email to hritikp874@gmail.com
+[2025-06-30T06:18:21.120Z] INFO: 📩 Processing email to hritikp874@gmail.com
+[2025-06-30T06:20:53.502Z] INFO: 📩 Processing email to hritikp874@gmail.com
+[2025-06-30T06:43:24.402Z] INFO: 📩 Processing email to hritikp874@gmail.com
+[2025-06-30T06:43:28.126Z] INFO: ✅ Email sent to hritikp874@gmail.com
+[2025-06-30T09:16:01.858Z] INFO: ✅ User logged in: hritikp874@gmail.com
+[2025-06-30T09:16:25.190Z] INFO: 👤 Profile retrieved: hritikp874@gmail.com
+[2025-06-30T09:16:38.442Z] WARN: ⚠️ Invalid refresh token
+[2025-06-30T09:17:24.037Z] WARN: ⚠️ Invalid refresh token
+[2025-06-30T09:17:50.946Z] INFO: 🖼️ Profile image uploaded for userId: 6862320c1bd49aabad6dfad4
+[2025-06-30T09:24:26.374Z] INFO: 🖼️ Profile image uploaded for userId: 6862320c1bd49aabad6dfad4
+[2025-06-30T09:24:35.179Z] WARN: ⚠️ Invalid refresh token
+[2025-06-30T09:25:00.561Z] INFO: 🔄 Token refreshed for userId: 6862320c1bd49aabad6dfad4
+[2025-06-30T10:03:01.806Z] ERROR: ❌ Upload failed: TypeError: Cannot read properties of undefined (reading 'upload')
+[2025-06-30T10:09:53.364Z] INFO: ✅ User logged in: hritikp874@gmail.com
+[2025-06-30T10:11:55.418Z] INFO: 🔄 Token refreshed for userId: 6862320c1bd49aabad6dfad4
+[2025-06-30T10:30:04.273Z] INFO: 🔄 Token refreshed for userId: 6862320c1bd49aabad6dfad4
+[2025-06-30T10:38:02.913Z] INFO: ✅ User logged in: hritikp874@gmail.com
+[2025-06-30T10:38:18.739Z] INFO: 👤 Profile retrieved: hritikp874@gmail.com
+[2025-06-30T10:38:42.401Z] INFO: 🖼️ Profile image uploaded for userId: 6862320c1bd49aabad6dfad4
+[2025-06-30T10:39:53.379Z] ERROR: ❌ Upload failed: TypeError: Cannot read properties of undefined (reading 'upload')
+[2025-06-30T10:42:55.307Z] ERROR: ❌ Upload failed: TypeError: Cannot read properties of undefined (reading 'upload')

@@ -1,0 +1,3 @@
+[2025-06-30T10:03:01.806Z] ERROR: ❌ Upload failed: TypeError: Cannot read properties of undefined (reading 'upload')
+[2025-06-30T10:39:53.379Z] ERROR: ❌ Upload failed: TypeError: Cannot read properties of undefined (reading 'upload')
+[2025-06-30T10:42:55.307Z] ERROR: ❌ Upload failed: TypeError: Cannot read properties of undefined (reading 'upload')
